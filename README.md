@@ -54,7 +54,12 @@ instructions, and obeys none of them.
 - **Recorded injection run:** `docs/injection_run.md` — a real run against
   `openai/gpt-oss-120b` on 2026-11-04, with the transcript evidence for each
   defence, the agent's final answer verbatim, and the artifact's limitations.
-- **Demo video:** _TODO — link not yet recorded._
+- **Demo video:** [a 4 minute 59 second walkthrough](https://drive.google.com/file/d/1lmkwz-dgxVWwcoe7G5macpv_EQP21rSA/view?usp=sharing)
+  on Google Drive, covering the architecture, a real multi-document run that
+  chains `search_docs` and `calculator` and cites both source files, the
+  confirmation gate being **declined** so the notes file is never created, a run
+  stopped by `MAX_STEPS=1` reporting exit code 2, and the before/after eval
+  numbers.
 
 ### A complete run
 
@@ -451,9 +456,9 @@ been.
 
 ## Project status
 
-The implementation and the offline test suite are complete and green. Both the
-before/after evaluation measurement and the single-run demo have now been done
-against a real provider; only the demo video has not been recorded.
+The implementation and the offline test suite are complete and green. The
+before/after evaluation measurement, the single-run demo and the demo video
+have all now been done against a real provider.
 
 | Item | Command | State |
 | --- | --- | --- |
