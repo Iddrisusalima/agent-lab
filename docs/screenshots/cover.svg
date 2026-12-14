@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1000" height="420" fill="#1e1e2e"/>
+  <rect x="0" y="0" width="1000" height="6" fill="#89b4fa"/>
+  <circle cx="34" cy="40" r="7" fill="#f38ba8"/>
+  <circle cx="58" cy="40" r="7" fill="#f9e2af"/>
+  <circle cx="82" cy="40" r="7" fill="#a6e3a1"/>
+  <text x="112" y="46" font-size="15" fill="#6c7086" font-family="Cascadia Mono, Consolas, monospace">agentlab run</text>
+
+  <text x="60" y="140" font-size="58" font-weight="700" fill="#cdd6f4">Agent Lab</text>
+  <text x="60" y="182" font-size="23" fill="#89b4fa">A CLI research agent where every failure mode is bounded</text>
+
+  <text x="60" y="246" font-size="16" fill="#6c7086" font-family="Cascadia Mono, Consolas, monospace">$ agentlab run &quot;...&quot;</text>
+  <text x="60" y="274" font-size="16" fill="#9399b2" font-family="Cascadia Mono, Consolas, monospace">  tool: search_docs  &#8594;  tool: calculator  &#8594;  final_answer</text>
+  <text x="60" y="302" font-size="16" fill="#94e2d5" font-family="Cascadia Mono, Consolas, monospace">  steps=3  total_tokens=6435  cost=$0.0012  exit=0</text>
+
+  <rect x="60" y="334" width="300" height="52" rx="6" fill="#313244"/>
+  <text x="76" y="356" font-size="13" fill="#6c7086">EVAL PASS RATE</text>
+  <text x="76" y="377" font-size="19" font-weight="700" fill="#a6e3a1">75.0%  &#8594;  91.7%</text>
+
+  <rect x="380" y="334" width="250" height="52" rx="6" fill="#313244"/>
+  <text x="396" y="356" font-size="13" fill="#6c7086">TEST SUITE</text>
+  <text x="396" y="377" font-size="19" font-weight="700" fill="#cdd6f4">969 passing</text>
+
+  <rect x="650" y="334" width="290" height="52" rx="6" fill="#313244"/>
+  <text x="666" y="356" font-size="13" fill="#6c7086">OFFLINE</text>
+  <text x="666" y="377" font-size="19" font-weight="700" fill="#cdd6f4">no key, no network</text>
+</svg>
